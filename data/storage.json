@@ -1,0 +1,11 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Alex",
+            "email": "alex@moringa.org"
+        }
+    ],
+    "projects": [],
+    "tasks": []
+}
