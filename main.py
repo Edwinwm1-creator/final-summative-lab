@@ -6,7 +6,7 @@ from models.user import User
 from models.project import Project
 from models.task import Task
 
-# Third-party package formatting requirement (satisfies Rubric Item #5)
+# Third-party package formatting requirement 
 try:
     from rich.console import Console
     from rich.table import Table
